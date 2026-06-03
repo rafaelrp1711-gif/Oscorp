@@ -1,0 +1,866 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* =========================
+   ROOT
+========================= */
+
+:root{
+
+    --bg:#04070d;
+
+    --green:#78ffc8;
+
+    --text:#ffffff;
+
+    --muted:#9ba7ba;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body{
+
+    font-family:'Space Grotesk',sans-serif;
+
+    background:#04070d;
+
+    color:white;
+
+    overflow-x:hidden;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+
+    position:fixed;
+
+    top:0;
+
+    width:100%;
+
+    z-index:999;
+
+    padding:28px 8%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:rgba(4,7,13,.35);
+
+    backdrop-filter:blur(14px);
+
+    border-bottom:1px solid rgba(255,255,255,.05);
+}
+
+/* LOGO */
+
+.logo{
+
+    font-size:1.3rem;
+
+    font-weight:700;
+
+    letter-spacing:4px;
+
+    color:white;
+}
+
+/* NAV */
+
+nav{
+
+    display:flex;
+
+    gap:40px;
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:#d6deea;
+
+    font-size:.95rem;
+
+    transition:.3s;
+}
+
+nav a:hover{
+
+    color:var(--green);
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+
+    position:relative;
+
+    min-height:100vh;
+
+    overflow:hidden;
+
+    display:flex;
+
+    align-items:center;
+}
+
+/* =========================
+   BANNER RESPONSIVO
+========================= */
+
+.banner-image{
+
+    position:absolute;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+    z-index:0;
+}
+
+/* IMAGEM */
+
+.banner-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    object-position:center;
+
+    display:flex;
+
+    filter:
+    brightness(.45)
+    contrast(1.08)
+    saturate(1.1);
+
+    transform:scale(1.03);
+}
+
+/* =========================
+   OVERLAY
+========================= */
+
+.hero-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:1;
+
+    background:
+
+    linear-gradient(
+        120deg,
+        rgba(3,6,12,.95) 10%,
+        rgba(3,8,18,.82) 45%,
+        rgba(5,16,25,.65) 100%
+    ),
+
+    radial-gradient(
+        circle at 80% 20%,
+        rgba(80,255,170,.16),
+        transparent 30%
+    ),
+
+    radial-gradient(
+        circle at 20% 80%,
+        rgba(0,180,255,.12),
+        transparent 30%
+    );
+}
+
+/* =========================
+   CONTEÚDO
+========================= */
+
+.hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    width:100%;
+
+    padding:140px 8%;
+
+    display:grid;
+
+    grid-template-columns:1.1fr .9fr;
+
+    gap:80px;
+
+    align-items:center;
+}
+
+/* =========================
+   ESQUERDA
+========================= */
+
+.hero-left{
+
+    max-width:760px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:30px;
+}
+
+/* TAG */
+
+.tag{
+
+    width:max-content;
+
+    padding:12px 20px;
+
+    border-radius:999px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    color:var(--green);
+
+    letter-spacing:2px;
+
+    font-size:.75rem;
+}
+
+/* TÍTULO */
+
+.hero-left h1{
+
+    font-size:5.5rem;
+
+    line-height:1;
+
+    letter-spacing:-3px;
+
+    max-width:700px;
+
+    background:linear-gradient(
+        to right,
+        #ffffff,
+        #9fffcf
+    );
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+}
+
+/* TEXTO */
+
+.hero-left p{
+
+    color:var(--muted);
+
+    line-height:1.9;
+
+    font-size:1.08rem;
+
+    max-width:600px;
+}
+
+/* =========================
+   BOTÕES
+========================= */
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+}
+
+/* BOTÕES */
+
+.btn-primary,
+.btn-secondary{
+
+    padding:16px 28px;
+
+    border-radius:14px;
+
+    text-decoration:none;
+
+    transition:.35s ease;
+}
+
+/* PRIMARY */
+
+.btn-primary{
+
+    background:linear-gradient(
+        135deg,
+        #78ffc8,
+        #44d49b
+    );
+
+    color:#04110b;
+
+    font-weight:600;
+
+    box-shadow:
+    0 10px 40px rgba(80,255,170,.2);
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-5px);
+}
+
+/* SECONDARY */
+
+.btn-secondary{
+
+    background:rgba(255,255,255,.03);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    color:white;
+
+    backdrop-filter:blur(10px);
+}
+
+.btn-secondary:hover{
+
+    transform:translateY(-5px);
+
+    border-color:rgba(120,255,200,.2);
+}
+
+/* =========================
+   DIREITA
+========================= */
+
+.hero-right{
+
+    display:grid;
+
+    gap:24px;
+}
+
+/* GLASS CARD */
+
+.glass-card{
+
+    padding:30px;
+
+    border-radius:24px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.06);
+
+    backdrop-filter:blur(16px);
+
+    transition:.4s;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+/* GLOW */
+
+.glass-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    radial-gradient(
+        circle at top left,
+        rgba(80,255,170,.12),
+        transparent 40%
+    );
+
+    opacity:0;
+
+    transition:.4s;
+}
+
+.glass-card:hover::before{
+
+    opacity:1;
+}
+
+/* HOVER */
+
+.glass-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:rgba(120,255,200,.15);
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.4);
+}
+
+/* ICON */
+
+.glass-card img{
+
+    width:52px;
+
+    margin-bottom:20px;
+
+    filter:
+    drop-shadow(0 0 12px rgba(80,255,170,.3));
+}
+
+/* TITLE */
+
+.glass-card h3{
+
+    margin-bottom:12px;
+
+    font-size:1.25rem;
+}
+
+/* TEXT */
+
+.glass-card p{
+
+    color:var(--muted);
+
+    line-height:1.7;
+}
+
+/* =========================
+   INFO
+========================= */
+
+.info{
+
+    padding:120px 8%;
+
+    background:#050911;
+}
+
+.info-box{
+
+    max-width:900px;
+}
+
+.info h2{
+
+    font-size:3rem;
+
+    margin-bottom:25px;
+
+    line-height:1.1;
+}
+
+.info p{
+
+    color:var(--muted);
+
+    line-height:1.9;
+
+    font-size:1.05rem;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+
+    padding:40px;
+
+    text-align:center;
+
+    color:#75839a;
+
+    border-top:1px solid rgba(255,255,255,.05);
+
+    background:#04070d;
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media(max-width:1100px){
+
+    .hero-content{
+
+        grid-template-columns:1fr;
+
+        gap:60px;
+    }
+
+    .hero-left{
+
+        text-align:center;
+
+        align-items:center;
+    }
+
+    .hero-left h1{
+
+        font-size:4rem;
+    }
+
+    .hero-left p{
+
+        max-width:100%;
+    }
+}
+
+@media(max-width:768px){
+
+    nav{
+
+        display:none;
+    }
+
+    .hero-content{
+
+        padding:120px 7%;
+    }
+
+    .hero-left h1{
+
+        font-size:3rem;
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        width:100%;
+    }
+
+    .btn-primary,
+    .btn-secondary{
+
+        width:100%;
+
+        text-align:center;
+    }
+
+    .info h2{
+
+        font-size:2.2rem;
+    }
+}
+/* =========================
+   ABOUT / STATS
+========================= */
+
+.about{
+
+    padding:140px 8%;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:70px;
+
+    align-items:center;
+
+    background:
+
+    radial-gradient(
+        circle at top right,
+        rgba(80,255,170,.08),
+        transparent 30%
+    ),
+
+    linear-gradient(
+        to bottom,
+        #050911,
+        #04070d
+    );
+}
+
+/* LEFT */
+
+.about-left{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+}
+
+/* TAG */
+
+.section-tag{
+
+    width:max-content;
+
+    padding:12px 18px;
+
+    border-radius:999px;
+
+    background:rgba(255,255,255,.03);
+
+    border:1px solid rgba(255,255,255,.06);
+
+    color:#78ffc8;
+
+    letter-spacing:2px;
+
+    font-size:.75rem;
+
+    backdrop-filter:blur(10px);
+}
+
+/* TITLE */
+
+.about-left h2{
+
+    font-size:3.4rem;
+
+    line-height:1.1;
+
+    max-width:650px;
+}
+
+/* TEXT */
+
+.about-left p{
+
+    color:#9ba7ba;
+
+    line-height:1.9;
+
+    font-size:1rem;
+
+    max-width:620px;
+}
+
+/* =========================
+   STATS GRID
+========================= */
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:24px;
+}
+
+/* CARD */
+
+.stat-card{
+
+    padding:35px;
+
+    border-radius:24px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.06);
+
+    backdrop-filter:blur(14px);
+
+    transition:.4s ease;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+/* GLOW */
+
+.stat-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    radial-gradient(
+        circle at top left,
+        rgba(80,255,170,.15),
+        transparent 40%
+    );
+
+    opacity:0;
+
+    transition:.4s;
+}
+
+.stat-card:hover::before{
+
+    opacity:1;
+}
+
+/* HOVER */
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:rgba(120,255,200,.18);
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.35);
+}
+
+/* NUMBER */
+
+.stat-card h3{
+
+    font-size:3rem;
+
+    color:#78ffc8;
+
+    margin-bottom:12px;
+
+    text-shadow:
+    0 0 20px rgba(80,255,170,.25);
+}
+
+/* LABEL */
+
+.stat-card span{
+
+    color:#d6deea;
+
+    font-size:1rem;
+
+    line-height:1.6;
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media(max-width:1000px){
+
+    .about{
+
+        grid-template-columns:1fr;
+
+        gap:50px;
+    }
+
+    .about-left{
+
+        text-align:center;
+
+        align-items:center;
+    }
+
+    .about-left h2{
+
+        font-size:2.7rem;
+    }
+}
+
+@media(max-width:768px){
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .about{
+
+        padding:100px 7%;
+    }
+
+    .about-left h2{
+
+        font-size:2.2rem;
+    }
+
+    .stat-card h3{
+
+        font-size:2.5rem;
+    }
+}
+/* =========================
+   FUNDO ABOUT
+========================= */
+
+.about{
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+/* IMAGEM DE FUNDO */
+
+.about-bg{
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:url("img/lab-bg.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    opacity:.08;
+
+    filter:
+    brightness(.8)
+    contrast(1.1);
+
+    transform:scale(1.05);
+
+    z-index:0;
+}
+
+/* CONTEÚDO ACIMA */
+
+.about-left,
+.stats-grid{
+
+    position:relative;
+
+    z-index:2;
+}
